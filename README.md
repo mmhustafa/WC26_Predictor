@@ -110,7 +110,7 @@ Two XGBoost regressors are trained independently — one for home goals and one 
 
 ## Results
 
-After 10,000 Monte Carlo simulations (total runtime: ~2.4 hours), the win probability table is as follows:
+After 10,000 Monte Carlo simulations, the win probability table is as follows:
 
 | Rank | Team | Wins | Win % |
 |---|---|---|---|
