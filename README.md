@@ -155,3 +155,4 @@ After 10,000 Monte Carlo simulations, the win probability table is as follows:
 Spain and Argentina emerge as the two dominant contenders, together accounting for over 44% of all simulated titles. France is the only other team with a double-digit win probability. The remaining 11 teams with non-zero probabilities hold realistic but slim chances, consistent with the depth of competition at a 48-team tournament.
 
 ---
+> **Note:** The notebook (`predict_wc26.ipynb`) contains the full implementation with inline comments, intermediate outputs, and printed examples at each stage — including a verbose single-tournament simulation that prints group tables, qualified teams, and every knockout round result before the Monte Carlo run begins.
