@@ -1,0 +1,49 @@
+team,group,confederation,fifa_rank,is_host
+Mexico,A,CONCACAF,15,1
+South Korea,A,AFC,25,0
+Czechia,A,UEFA,41,0
+South Africa,A,CAF,60,0
+Switzerland,B,UEFA,19,0
+Canada,B,CONCACAF,30,1
+Qatar,B,AFC,55,0
+Bosnia and Herzegovina,B,UEFA,90,0
+Brazil,C,CONMEBOL,6,0
+Morocco,C,CAF,8,0
+Scotland,C,UEFA,43,0
+Haiti,C,CONCACAF,100,0
+United States,D,CONCACAF,16,1
+Turkey,D,UEFA,22,0
+Australia,D,AFC,27,0
+Paraguay,D,CONMEBOL,40,0
+Germany,E,UEFA,10,0
+Ecuador,E,CONMEBOL,23,0
+Ivory Coast,E,CAF,34,0
+Curaçao,E,CONCACAF,82,0
+Netherlands,F,UEFA,7,0
+Japan,F,AFC,18,0
+Sweden,F,UEFA,38,0
+Tunisia,F,CAF,44,0
+Belgium,G,UEFA,9,0
+Iran,G,AFC,21,0
+Egypt,G,CAF,29,0
+New Zealand,G,OFC,85,0
+Spain,H,UEFA,2,0
+Uruguay,H,CONMEBOL,17,0
+Saudi Arabia,H,AFC,61,0
+Cape Verde,H,CAF,69,0
+France,I,UEFA,1,0
+Senegal,I,CAF,14,0
+Norway,I,UEFA,31,0
+Iraq,I,AFC,57,0
+Argentina,J,CONMEBOL,3,0
+Austria,J,UEFA,24,0
+Algeria,J,CAF,28,0
+Jordan,J,AFC,63,0
+Portugal,K,UEFA,5,0
+Colombia,K,CONMEBOL,13,0
+DR Congo,K,CAF,46,0
+Uzbekistan,K,AFC,50,0
+England,L,UEFA,4,0
+Croatia,L,UEFA,11,0
+Panama,L,CONCACAF,33,0
+Ghana,L,CAF,74,0
